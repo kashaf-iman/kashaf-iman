@@ -35,4 +35,4 @@
 |--------|-------------|
 | [IdeaSpark](https://github.com/kashaf-iman/IdeaSpark) | ✨ javascript project |
 | [uniride-backend](https://github.com/kashaf-iman/uniride-backend) | 🚗 backend for uniride app |
-| [final
+| [final-scd-project](https://github.com/kashaf-iman/final-scd-project) | ⚡ fastapi + html/css project |
